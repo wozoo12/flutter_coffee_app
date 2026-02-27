@@ -1,0 +1,100 @@
+name: coffee_app_flutter
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# ... (phần version, v.v. giữ nguyên)
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.1 <4.0.0' # Sửa đổi một chút cho tương thích rộng hơn
+
+# Dependencies specify other packages that your package needs in order to work.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+  # --- CÁC THƯ VIỆN ĐÃ THÊM ---
+  firebase_core: ^3.1.1   # Bắt buộc để chạy Firebase
+  firebase_auth: ^5.1.1   # Cho chức năng Đăng nhập/Đăng ký
+  firebase_database: ^11.0.1 # Cho lưu trữ dữ liệu trên Realtime Database
+  provider: ^6.1.2        # Cho quản lý State (Giỏ hàng)
+  intl: ^0.20.2
+  cloud_firestore: ^5.4.4
+  shared_preferences: ^2.3.2 # Dùng để lưu trữ dữ liệu nhỏ (key-value) ngay trên thiết bị của người dùng.
+  webview_flutter: ^4.7.0
+  crypto: ^3.0.3
+  qr_flutter: ^4.1.0  # <--- thư viện tạo mã QR
+
+
+  # --- KẾT THÚC PHẦN ĐÃ THÊM ---
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.3
+  flutter_lints: ^4.0.0  # <--- ĐÃ CHUYỂN LÊN ĐÂY (VỊ TRÍ ĐÚNG)
+
+# ====================================================
+# CHÚ Ý: HAI PHẦN DƯỚI ĐÂY PHẢI NẰM SÁT LỀ TRÁI
+# KHÔNG THỤT ĐẦU DÒNG
+# ====================================================
+
+# Cấu hình Icon (Đã sửa warning 'flutter_icons' thành 'flutter_launcher_icons')
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/images/logo.jpg" # Đã đổi thành JPG
+  min_sdk_android: 21
+
+# Cấu hình Màn hình chào
+flutter_native_splash:
+  color: "#FFF7ED"
+  image: "assets/images/logo.jpg"
+  android_12:
+    color: "#FFF7ED"
+    image: "assets/images/logo.jpg"
+  fullscreen: true
+
+  # (Đã xóa dòng flutter_lints sai ở đây đi)
+
+# ... (phần flutter: giữ nguyên)
+flutter:
+
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  # assets:
+  assets:
+    - assets/images/americano.jpg
+    - assets/images/americano1.png
+    - assets/images/caffe-latte.jpg
+    - assets/images/cappuccino.jpg
+    - assets/images/cappuccino1.png
+    - assets/images/caramellatte.jpg
+    - assets/images/cold-brew.jpg
+    - assets/images/double-espresso.jpg
+    - assets/images/espresso1.png
+    - assets/images/espresso-macchiato.png
+    - assets/images/flatwhite.jpg
+    - assets/images/iced-caramel-macchiato.jpg
+    - assets/images/iced-vanilla-latte.jpg
+    - assets/images/latte1.png
+    - assets/images/macchiato1.jpg
+    - assets/images/mocha.jpg
+    - assets/images/splash_background.jpg
+    - assets/images/image_not_supported.png
+    - assets/images/banner1.png
+    - assets/images/banner2.png
+    - assets/images/banner3.png
+    - assets/images/banner4.png
+    - assets/images/banner5.png
+    - assets/images/logo.jpg
+
+  # ... (phần fonts giữ nguyên)
